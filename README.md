@@ -31,12 +31,21 @@ Rhine-Waal University of Applied Sciences, Germany
 - Algorithms
 - Problem Solving
 
-## Featured Projects
-- Sales Data Analysis
-- HR Workforce Attrition Analytics
-- Restaurant Business Analytics
-- Python Programming Projects
-- Java Programming Project
+## Featured Data Analytics Projects
+
+### 1. E-Commerce Sales & Profitability Analysis
+End-to-end analysis of sales, revenue, profitability, customers, and product performance using SQL, Python, Excel, and Tableau.
+
+[View Project](https://github.com/akramhossen10/ecommerce-sales-profitability-analysis)
+
+### 2. HR Workforce & Attrition Analytics
+Workforce analytics using 2,200 synthetic employee records to investigate employee trends, attrition, and workforce KPIs.
+
+[View Project](https://github.com/akramhossen10/hr-workforce-attrition-analytics)
+
+### 3. Restaurant Business Analytics
+Restaurant sales, revenue, menu performance, and order analysis.
+
 
 ## Career Interests
 Seeking Werkstudent opportunities in Data Analytics, Business Analytics, and Business Intelligence in Germany.
